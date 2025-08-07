@@ -13,7 +13,7 @@ build-backend = "poetry.core.masonry.api"
 
 [tool.poetry.dependencies]
 python = ">=3.12,<3.13"
-langgraph = "0.2.52"
+langgraph = "^0.2.56"
 langchain-core = "^0.3.25"
 langchain-openai = "0.2.3"
 langchain-anthropic = "0.2.3"
